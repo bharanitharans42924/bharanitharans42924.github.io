@@ -1,0 +1,10 @@
+[
+ {
+      "grouping":"Languages, Operating Systems & Tools",
+      "skills":[ "Java","Python","git","subversion","linux","bash","php","jquery","javascript"]
+  },
+  {
+      "grouping":"Platform Development & Administration",
+      "skills":[ "Atlassian","Bamboo","Bitbucket","NGINX","MySQL","Wordpress"]
+  }
+]
